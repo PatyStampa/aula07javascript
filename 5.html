@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let quantidade = parseInt(prompt("Digite a quantidade de nomes"));
+         // criar vetor
+        let nomes = [];
+        for (let i = 0; i < quantidade; i++) {
+            let x = prompt("Digite o  : " + (i + 1) + "º nome");  
+            nomes.push(x); 
+            document.writeln((i+1) + "º Nome : " + nomes[i] + "<br/>");           
+        }
+
+        //imprimir o conteúdo do vetor
+        /*for (let i = 0; i < quantidade; i++) {
+           document.writeln((i+1) + "º Nome : " + nomes[i] + "<br/>");         
+        }*/
+    </script>
+</body>
+</html>
